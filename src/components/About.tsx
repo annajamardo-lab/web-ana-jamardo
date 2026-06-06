@@ -18,7 +18,7 @@ export function About() {
             <img
               src="/assets/puente.jpg"
               alt="Ana Jamardo Chenlo en el puente de un buque"
-              className="aspect-square w-full object-cover"
+              className="aspect-[4/5] w-full object-cover object-[20%_40%]"
             />
           </div>
         </div>
